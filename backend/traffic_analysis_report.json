@@ -1,0 +1,511 @@
+{
+  "analysis_date": "2025-10-18 17:55:36",
+  "video_info": {
+    "path": "/Users/atqiya/Downloads/traffic.mp4",
+    "duration_seconds": 126.49,
+    "fps": 59,
+    "total_frames": 7463,
+    "frames_analyzed": 7
+  },
+  "metrics": {
+    "avg_vehicles_per_frame": 36,
+    "vehicle_type_distribution": {
+      "cars": 219,
+      "trucks": 10,
+      "buses": 1,
+      "motorcycles": 22
+    },
+    "avg_pedestrians_per_frame": 4,
+    "avg_congestion_level": 0.814,
+    "max_congestion_level": 0.9,
+    "congestion_rating": "CRITICAL - Severe congestion, immediate action needed"
+  },
+  "ai_insights": {
+    "safety_issues_detected": [
+      "Pedestrians crossing between vehicles",
+      "motorcycles close to cars",
+      "jaywalking",
+      "vehicles blocking crosswalk",
+      "motorcycles on sidewalk",
+      "vehicles blocking pedestrian crossing",
+      "motorcycles on sidewalks",
+      "Vehicles blocking the intersection"
+    ],
+    "infrastructure_issues": [
+      "faded road markings",
+      "Faded road markings",
+      "crosswalk partially blocked by vehicles",
+      "vehicles blocking crosswalk",
+      "Insufficient pedestrian crossing signals"
+    ],
+    "risk_level_distribution": {
+      "high": 4,
+      "medium": 3
+    },
+    "traffic_flow_states": [
+      "slow",
+      "congested",
+      "congested",
+      "congested",
+      "congested",
+      "congested",
+      "congested"
+    ]
+  },
+  "issues_detected": [
+    {
+      "type": "IMMEDIATE SAFETY CONCERN",
+      "severity": "CRITICAL",
+      "description": "repaint road markings"
+    },
+    {
+      "type": "IMMEDIATE SAFETY CONCERN",
+      "severity": "CRITICAL",
+      "description": "prevent motorcycles from using sidewalks"
+    },
+    {
+      "type": "IMMEDIATE SAFETY CONCERN",
+      "severity": "CRITICAL",
+      "description": "Enhance road markings"
+    },
+    {
+      "type": "IMMEDIATE SAFETY CONCERN",
+      "severity": "CRITICAL",
+      "description": "Enforce no blocking of crosswalks"
+    },
+    {
+      "type": "IMMEDIATE SAFETY CONCERN",
+      "severity": "CRITICAL",
+      "description": "Increase pedestrian crossing time"
+    },
+    {
+      "type": "Safety Issue",
+      "severity": "HIGH",
+      "description": "Pedestrians crossing between vehicles"
+    },
+    {
+      "type": "Safety Issue",
+      "severity": "HIGH",
+      "description": "motorcycles close to cars"
+    },
+    {
+      "type": "Safety Issue",
+      "severity": "HIGH",
+      "description": "jaywalking"
+    },
+    {
+      "type": "Safety Issue",
+      "severity": "HIGH",
+      "description": "vehicles blocking crosswalk"
+    },
+    {
+      "type": "Safety Issue",
+      "severity": "HIGH",
+      "description": "motorcycles on sidewalk"
+    },
+    {
+      "type": "Infrastructure Issue",
+      "severity": "MEDIUM",
+      "description": "faded road markings"
+    },
+    {
+      "type": "Infrastructure Issue",
+      "severity": "MEDIUM",
+      "description": "Faded road markings"
+    },
+    {
+      "type": "Infrastructure Issue",
+      "severity": "MEDIUM",
+      "description": "crosswalk partially blocked by vehicles"
+    },
+    {
+      "type": "Infrastructure Issue",
+      "severity": "MEDIUM",
+      "description": "vehicles blocking crosswalk"
+    },
+    {
+      "type": "Infrastructure Issue",
+      "severity": "MEDIUM",
+      "description": "Insufficient pedestrian crossing signals"
+    },
+    {
+      "type": "High Congestion",
+      "severity": "HIGH",
+      "description": "Average congestion at 81.4% - Critical levels"
+    }
+  ],
+  "recommendations": [
+    {
+      "category": "Immediate Action Required",
+      "priority": "CRITICAL",
+      "suggestion": "repaint road markings",
+      "impact": "Address immediate safety hazard",
+      "cost": "Varies - Immediate attention required"
+    },
+    {
+      "category": "Immediate Action Required",
+      "priority": "CRITICAL",
+      "suggestion": "prevent motorcycles from using sidewalks",
+      "impact": "Address immediate safety hazard",
+      "cost": "Varies - Immediate attention required"
+    },
+    {
+      "category": "Immediate Action Required",
+      "priority": "CRITICAL",
+      "suggestion": "Enhance road markings",
+      "impact": "Address immediate safety hazard",
+      "cost": "Varies - Immediate attention required"
+    },
+    {
+      "category": "Immediate Action Required",
+      "priority": "CRITICAL",
+      "suggestion": "Enforce no blocking of crosswalks",
+      "impact": "Address immediate safety hazard",
+      "cost": "Varies - Immediate attention required"
+    },
+    {
+      "category": "Immediate Action Required",
+      "priority": "CRITICAL",
+      "suggestion": "Increase pedestrian crossing time",
+      "impact": "Address immediate safety hazard",
+      "cost": "Varies - Immediate attention required"
+    },
+    {
+      "category": "AI-Recommended Improvement",
+      "priority": "HIGH",
+      "suggestion": "repaint road markings",
+      "impact": "Based on detailed visual traffic analysis",
+      "cost": "See detailed cost estimate"
+    },
+    {
+      "category": "AI-Recommended Improvement",
+      "priority": "HIGH",
+      "suggestion": "consider additional signage for crosswalk",
+      "impact": "Based on detailed visual traffic analysis",
+      "cost": "See detailed cost estimate"
+    },
+    {
+      "category": "AI-Recommended Improvement",
+      "priority": "HIGH",
+      "suggestion": "Improve road markings",
+      "impact": "Based on detailed visual traffic analysis",
+      "cost": "See detailed cost estimate"
+    },
+    {
+      "category": "AI-Recommended Improvement",
+      "priority": "HIGH",
+      "suggestion": "add motorcycle lane",
+      "impact": "Based on detailed visual traffic analysis",
+      "cost": "See detailed cost estimate"
+    },
+    {
+      "category": "AI-Recommended Improvement",
+      "priority": "HIGH",
+      "suggestion": "increase enforcement of traffic laws",
+      "impact": "Based on detailed visual traffic analysis",
+      "cost": "See detailed cost estimate"
+    },
+    {
+      "category": "AI-Recommended Improvement",
+      "priority": "HIGH",
+      "suggestion": "Install clearer pedestrian signals",
+      "impact": "Based on detailed visual traffic analysis",
+      "cost": "See detailed cost estimate"
+    },
+    {
+      "category": "AI-Recommended Improvement",
+      "priority": "HIGH",
+      "suggestion": "Implement a pedestrian crossing signal",
+      "impact": "Based on detailed visual traffic analysis",
+      "cost": "See detailed cost estimate"
+    },
+    {
+      "category": "Traffic Flow Management",
+      "priority": "HIGH",
+      "suggestion": "Deploy adaptive traffic light system with AI-based timing optimization",
+      "impact": "Reduce congestion by 25-35%",
+      "cost": "Medium-High ($75k-$150k)"
+    },
+    {
+      "category": "Safety Enhancement",
+      "priority": "CRITICAL",
+      "suggestion": "Implement comprehensive safety audit and immediate interventions",
+      "impact": "Significantly reduce accident risk",
+      "cost": "High ($50k-$200k depending on scope)"
+    }
+  ],
+  "summary": "AI-powered analysis identified 16 significant issue(s). Analyzed 7 frames across 126.5 seconds of footage. Traffic congestion level: CRITICAL - Severe congestion, immediate action needed. Dominant traffic flow state: congested. Generated 14 evidence-based recommendation(s).",
+  "detailed_frame_analyses": [
+    {
+      "frame_number": 1000,
+      "timestamp": 16.949152542372882,
+      "analysis": {
+        "vehicle_count": 27,
+        "vehicle_types": {
+          "cars": 22,
+          "trucks": 1,
+          "buses": 0,
+          "motorcycles": 4
+        },
+        "pedestrian_count": 3,
+        "congestion_percent": 70,
+        "traffic_flow": "slow",
+        "lane_usage": "Four lanes occupied by cars, one lane with motorcycles",
+        "safety_issues": [
+          "motorcycles close to cars"
+        ],
+        "visibility_problems": [
+          "none"
+        ],
+        "infrastructure_issues": [
+          "faded road markings"
+        ],
+        "immediate_actions": [
+          "repaint road markings"
+        ],
+        "recommendations": [
+          "optimize signal timing",
+          "add motorcycle lane"
+        ],
+        "risk_level": "medium",
+        "notes": "Traffic is slow but moving; no immediate hazards observed."
+      },
+      "raw_response": "```json\n{\n  \"vehicle_count\": 27,\n  \"vehicle_types\": {\n    \"cars\": 22,\n    \"trucks\": 1,\n    \"buses\": 0,\n    \"motorcycles\": 4\n  },\n  \"pedestrian_count\": 3,\n  \"congestion_percent\": 70,\n  \"traffic_flow\": \"slow\",\n  \"lane_usage\": \"Four lanes occupied by cars, one lane with motorcycles\",\n  \"safety_issues\": [\"motorcycles close to cars\"],\n  \"visibility_problems\": [\"none\"],\n  \"infrastructure_issues\": [\"faded road markings\"],\n  \"immediate_actions\": [\"repaint road markings\"],\n  \"recommendations\": [\"optimize signal timing\", \"add motorcycle lane\"],\n  \"risk_level\": \"medium\",\n  \"notes\": \"Traffic is slow but moving; no immediate hazards observed.\"\n}\n```",
+      "success": true
+    },
+    {
+      "frame_number": 2000,
+      "timestamp": 33.898305084745765,
+      "analysis": {
+        "vehicle_count": 33,
+        "vehicle_types": {
+          "cars": 30,
+          "trucks": 1,
+          "buses": 0,
+          "motorcycles": 2
+        },
+        "pedestrian_count": 5,
+        "congestion_percent": 80,
+        "traffic_flow": "congested",
+        "lane_usage": "All lanes are occupied with vehicles, with some vehicles partially blocking the crosswalk.",
+        "safety_issues": [
+          "vehicles blocking crosswalk",
+          "motorcycles on sidewalk"
+        ],
+        "visibility_problems": [
+          "none"
+        ],
+        "infrastructure_issues": [
+          "crosswalk partially blocked by vehicles"
+        ],
+        "immediate_actions": [
+          "enforce no blocking of crosswalk",
+          "prevent motorcycles from using sidewalks"
+        ],
+        "recommendations": [
+          "increase enforcement of traffic laws",
+          "consider additional signage for crosswalk"
+        ],
+        "risk_level": "medium",
+        "notes": "Traffic is heavy, and vehicles are encroaching on pedestrian areas, which could lead to safety issues."
+      },
+      "raw_response": "```json\n{\n  \"vehicle_count\": 33,\n  \"vehicle_types\": {\n    \"cars\": 30,\n    \"trucks\": 1,\n    \"buses\": 0,\n    \"motorcycles\": 2\n  },\n  \"pedestrian_count\": 5,\n  \"congestion_percent\": 80,\n  \"traffic_flow\": \"congested\",\n  \"lane_usage\": \"All lanes are occupied with vehicles, with some vehicles partially blocking the crosswalk.\",\n  \"safety_issues\": [\"vehicles blocking crosswalk\", \"motorcycles on sidewalk\"],\n  \"visibility_problems\": [\"none\"],\n  \"infrastructure_issues\": [\"crosswalk partially blocked by vehicles\"],\n  \"immediate_actions\": [\"enforce no blocking of crosswalk\", \"prevent motorcycles from using sidewalks\"],\n  \"recommendations\": [\"increase enforcement of traffic laws\", \"consider additional signage for crosswalk\"],\n  \"risk_level\": \"medium\",\n  \"notes\": \"Traffic is heavy, and vehicles are encroaching on pedestrian areas, which could lead to safety issues.\"\n}\n```",
+      "success": true
+    },
+    {
+      "frame_number": 3000,
+      "timestamp": 50.847457627118644,
+      "analysis": {
+        "vehicle_count": 36,
+        "vehicle_types": {
+          "cars": 32,
+          "trucks": 1,
+          "buses": 1,
+          "motorcycles": 2
+        },
+        "pedestrian_count": 6,
+        "congestion_percent": 90,
+        "traffic_flow": "congested",
+        "lane_usage": "All lanes are occupied with vehicles, including some vehicles blocking the intersection.",
+        "safety_issues": [
+          "Vehicles blocking the intersection",
+          "Pedestrians crossing between vehicles"
+        ],
+        "visibility_problems": [
+          "Potential obstruction from vehicles for crossing pedestrians"
+        ],
+        "infrastructure_issues": [
+          "Faded road markings",
+          "Insufficient pedestrian crossing signals"
+        ],
+        "immediate_actions": [
+          "Enforce no blocking of intersections",
+          "Increase pedestrian crossing time at signals"
+        ],
+        "recommendations": [
+          "Improve road markings",
+          "Install clearer pedestrian signals"
+        ],
+        "risk_level": "high",
+        "notes": "The scene shows a high level of congestion with vehicles blocking pedestrian paths, increasing the risk of accidents."
+      },
+      "raw_response": "```json\n{\n  \"vehicle_count\": 36,\n  \"vehicle_types\": {\n    \"cars\": 32,\n    \"trucks\": 1,\n    \"buses\": 1,\n    \"motorcycles\": 2\n  },\n  \"pedestrian_count\": 6,\n  \"congestion_percent\": 90,\n  \"traffic_flow\": \"congested\",\n  \"lane_usage\": \"All lanes are occupied with vehicles, including some vehicles blocking the intersection.\",\n  \"safety_issues\": [\n    \"Vehicles blocking the intersection\",\n    \"Pedestrians crossing between vehicles\"\n  ],\n  \"visibility_problems\": [\n    \"Potential obstruction from vehicles for crossing pedestrians\"\n  ],\n  \"infrastructure_issues\": [\n    \"Faded road markings\",\n    \"Insufficient pedestrian crossing signals\"\n  ],\n  \"immediate_actions\": [\n    \"Enforce no blocking of intersections\",\n    \"Increase pedestrian crossing time at signals\"\n  ],\n  \"recommendations\": [\n    \"Improve road markings\",\n    \"Install clearer pedestrian signals\"\n  ],\n  \"risk_level\": \"high\",\n  \"notes\": \"The scene shows a high level of congestion with vehicles blocking pedestrian paths, increasing the risk of accidents.\"\n}\n```",
+      "success": true
+    },
+    {
+      "frame_number": 4000,
+      "timestamp": 67.79661016949153,
+      "analysis": {
+        "vehicle_count": 39,
+        "vehicle_types": {
+          "cars": 35,
+          "trucks": 1,
+          "buses": 0,
+          "motorcycles": 3
+        },
+        "pedestrian_count": 5,
+        "congestion_percent": 80,
+        "traffic_flow": "congested",
+        "lane_usage": "All lanes are occupied with vehicles, indicating heavy usage.",
+        "safety_issues": [
+          "jaywalking"
+        ],
+        "visibility_problems": [
+          "none"
+        ],
+        "infrastructure_issues": [
+          "faded road markings"
+        ],
+        "immediate_actions": [
+          "Enhance road markings",
+          "Increase pedestrian awareness"
+        ],
+        "recommendations": [
+          "Implement a pedestrian crossing signal",
+          "Optimize traffic signal timing"
+        ],
+        "risk_level": "medium",
+        "notes": "Traffic is heavily congested with potential for increased delays. Pedestrian safety could be improved with clearer markings and signals."
+      },
+      "raw_response": "```json\n{\n  \"vehicle_count\": 39,\n  \"vehicle_types\": {\n    \"cars\": 35,\n    \"trucks\": 1,\n    \"buses\": 0,\n    \"motorcycles\": 3\n  },\n  \"pedestrian_count\": 5,\n  \"congestion_percent\": 80,\n  \"traffic_flow\": \"congested\",\n  \"lane_usage\": \"All lanes are occupied with vehicles, indicating heavy usage.\",\n  \"safety_issues\": [\"jaywalking\"],\n  \"visibility_problems\": [\"none\"],\n  \"infrastructure_issues\": [\"faded road markings\"],\n  \"immediate_actions\": [\"Enhance road markings\", \"Increase pedestrian awareness\"],\n  \"recommendations\": [\n    \"Implement a pedestrian crossing signal\",\n    \"Optimize traffic signal timing\"\n  ],\n  \"risk_level\": \"medium\",\n  \"notes\": \"Traffic is heavily congested with potential for increased delays. Pedestrian safety could be improved with clearer markings and signals.\"\n}\n```",
+      "success": true
+    },
+    {
+      "frame_number": 5000,
+      "timestamp": 84.7457627118644,
+      "analysis": {
+        "vehicle_count": 37,
+        "vehicle_types": {
+          "cars": 30,
+          "trucks": 2,
+          "buses": 0,
+          "motorcycles": 5
+        },
+        "pedestrian_count": 5,
+        "congestion_percent": 80,
+        "traffic_flow": "congested",
+        "lane_usage": "All lanes are occupied with vehicles, motorcycles are on the side.",
+        "safety_issues": [
+          "jaywalking",
+          "vehicles blocking crosswalk"
+        ],
+        "visibility_problems": [
+          "none"
+        ],
+        "infrastructure_issues": [
+          "vehicles blocking crosswalk"
+        ],
+        "immediate_actions": [
+          "Enforce no blocking of crosswalks",
+          "Increase pedestrian crossing time"
+        ],
+        "recommendations": [
+          "Improve traffic signal timing",
+          "Add signage to prevent blocking"
+        ],
+        "risk_level": "high",
+        "notes": "Traffic is heavily congested with vehicles blocking pedestrian paths, increasing risk for pedestrians."
+      },
+      "raw_response": "```json\n{\n  \"vehicle_count\": 37,\n  \"vehicle_types\": {\n    \"cars\": 30,\n    \"trucks\": 2,\n    \"buses\": 0,\n    \"motorcycles\": 5\n  },\n  \"pedestrian_count\": 5,\n  \"congestion_percent\": 80,\n  \"traffic_flow\": \"congested\",\n  \"lane_usage\": \"All lanes are occupied with vehicles, motorcycles are on the side.\",\n  \"safety_issues\": [\"jaywalking\", \"vehicles blocking crosswalk\"],\n  \"visibility_problems\": [\"none\"],\n  \"infrastructure_issues\": [\"vehicles blocking crosswalk\"],\n  \"immediate_actions\": [\"Enforce no blocking of crosswalks\", \"Increase pedestrian crossing time\"],\n  \"recommendations\": [\"Improve traffic signal timing\", \"Add signage to prevent blocking\"],\n  \"risk_level\": \"high\",\n  \"notes\": \"Traffic is heavily congested with vehicles blocking pedestrian paths, increasing risk for pedestrians.\"\n}\n```",
+      "success": true
+    },
+    {
+      "frame_number": 6000,
+      "timestamp": 101.69491525423729,
+      "analysis": {
+        "vehicle_count": 35,
+        "vehicle_types": {
+          "cars": 30,
+          "trucks": 2,
+          "buses": 0,
+          "motorcycles": 3
+        },
+        "pedestrian_count": 3,
+        "congestion_percent": 85,
+        "traffic_flow": "congested",
+        "lane_usage": "All lanes are occupied with vehicles, indicating heavy usage.",
+        "safety_issues": [
+          "jaywalking",
+          "vehicles blocking crosswalk"
+        ],
+        "visibility_problems": [
+          "none observed"
+        ],
+        "infrastructure_issues": [
+          "faded road markings"
+        ],
+        "immediate_actions": [
+          "Enforce pedestrian crossing rules",
+          "Clear crosswalks"
+        ],
+        "recommendations": [
+          "Improve road markings",
+          "Increase signage for pedestrian crossings"
+        ],
+        "risk_level": "high",
+        "notes": "Traffic is heavily congested with vehicles blocking pedestrian pathways, increasing risk for accidents."
+      },
+      "raw_response": "```json\n{\n  \"vehicle_count\": 35,\n  \"vehicle_types\": {\n    \"cars\": 30,\n    \"trucks\": 2,\n    \"buses\": 0,\n    \"motorcycles\": 3\n  },\n  \"pedestrian_count\": 3,\n  \"congestion_percent\": 85,\n  \"traffic_flow\": \"congested\",\n  \"lane_usage\": \"All lanes are occupied with vehicles, indicating heavy usage.\",\n  \"safety_issues\": [\"jaywalking\", \"vehicles blocking crosswalk\"],\n  \"visibility_problems\": [\"none observed\"],\n  \"infrastructure_issues\": [\"faded road markings\"],\n  \"immediate_actions\": [\"Enforce pedestrian crossing rules\", \"Clear crosswalks\"],\n  \"recommendations\": [\n    \"Improve road markings\",\n    \"Increase signage for pedestrian crossings\"\n  ],\n  \"risk_level\": \"high\",\n  \"notes\": \"Traffic is heavily congested with vehicles blocking pedestrian pathways, increasing risk for accidents.\"\n}\n```",
+      "success": true
+    },
+    {
+      "frame_number": 7000,
+      "timestamp": 118.64406779661017,
+      "analysis": {
+        "vehicle_count": 45,
+        "vehicle_types": {
+          "cars": 40,
+          "trucks": 2,
+          "buses": 0,
+          "motorcycles": 3
+        },
+        "pedestrian_count": 3,
+        "congestion_percent": 85,
+        "traffic_flow": "congested",
+        "lane_usage": "All lanes are occupied with vehicles, including some motorcycles on the side.",
+        "safety_issues": [
+          "vehicles blocking pedestrian crossing",
+          "motorcycles on sidewalks"
+        ],
+        "visibility_problems": [
+          "none observed"
+        ],
+        "infrastructure_issues": [
+          "faded road markings"
+        ],
+        "immediate_actions": [
+          "enforce no blocking of pedestrian crossings",
+          "prevent motorcycles from using sidewalks"
+        ],
+        "recommendations": [
+          "repaint road markings",
+          "optimize signal timing to improve flow"
+        ],
+        "risk_level": "high",
+        "notes": "Traffic is heavily congested with vehicles blocking crosswalks, posing risks to pedestrian safety."
+      },
+      "raw_response": "```json\n{\n  \"vehicle_count\": 45,\n  \"vehicle_types\": {\"cars\": 40, \"trucks\": 2, \"buses\": 0, \"motorcycles\": 3},\n  \"pedestrian_count\": 3,\n  \"congestion_percent\": 85,\n  \"traffic_flow\": \"congested\",\n  \"lane_usage\": \"All lanes are occupied with vehicles, including some motorcycles on the side.\",\n  \"safety_issues\": [\"vehicles blocking pedestrian crossing\", \"motorcycles on sidewalks\"],\n  \"visibility_problems\": [\"none observed\"],\n  \"infrastructure_issues\": [\"faded road markings\"],\n  \"immediate_actions\": [\"enforce no blocking of pedestrian crossings\", \"prevent motorcycles from using sidewalks\"],\n  \"recommendations\": [\"repaint road markings\", \"optimize signal timing to improve flow\"],\n  \"risk_level\": \"high\",\n  \"notes\": \"Traffic is heavily congested with vehicles blocking crosswalks, posing risks to pedestrian safety.\"\n}\n```",
+      "success": true
+    }
+  ]
+}
